@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+.logo {
+    margin-top: 24px;
+    margin-left: 99px;
+}
+
+.header {
+    width: 1440px;
+    height: 84px;
+    background-color: white;
+    position: fixed;
+    top: 0;
+    display: flex;
+    z-index: 1000;
+}
+
+.nav {
+    font-family: Roboto;
+    font-size: 17px;
+    font-weight: 400;
+    color: #636060;
+}
+
+.navigations {
+    display: flex;
+    gap: 50px;
+    margin-left: 676px;
+    margin-top: 33px;
+}
+
+.cont {
+    position: relative;
+}
+
+.cover {
+    width: 1440px;
+    height: 606px;
+    margin-top: 84px;
+}
+ 
+h1 {
+    color: white;
+    font-family: Roboto;
+    font-size: 79px;
+    font-weight: 700;
+    position: absolute;
+    top: 238px;
+    left: 408px;
+}
+h2 {
+    color: white;
+    font-family: Roboto;
+    font-size: 19px;
+    font-weight: 400;
+    position: absolute;
+    top: 360px;
+    left: 553px;
+}
+
+h3 {
+    color: #636060;
+    size: 17px;
+    font-family: Roboto;
+    font-weight: 400;
+    margin-top: 84px;
+    margin-left: 100px;
+}
+
+h4 {
+    color: #010101;
+    font-size: 28px;
+    font-weight: 400;
+    font-family: Roboto;
+    margin-top: 9px;
+    margin-left: 100px;
+}
+
+h5 {
+    color: #636060;
+    size: 20px;
+    font-weight: 400;
+    font-family: Roboto;
+    margin-left: 100px;
+    margin-top: 37px;
+    width: 235px;
+    height: 115px;
+}
+
+.main {
+    display: flex;
+}
+
+.main img {
+    width: 286px;
+    height: 195px; 
+}
+
+
+
+.right {
+    margin-top: 84px;
+    margin-left: 83px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 33px;
+}
+
+.text {
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 400;
+    color: #636060;
+}
+
+h6 {
+    color: #343232;
+    font-family: Roboto;
+    font-size: 19px;
+    font-weight: 400;
+    margin-top: 23px;
+    margin-bottom: 9px;
+}
+
+.burger-icon {
+    display: none !important;
+    font-size: 24px !important;
+    cursor: pointer;
+}
+
+@media only screen and (max-width: 768px) {
+    .header, .cover {
+        width: 100%;
+    }
+    .nav {
+        display: none;
+    }
+    .burger-icon {
+        display: block !important;
+    }
+    .navigations {
+        margin-left: auto;
+        margin-right: 30px;
+        margin-top: 30px;
+    }
+    .logo {
+        margin-left: 20px;
+    }
+    h1 {
+        font-size: 29px;
+        left: 5% !important;
+        width: 90%;
+        text-align: center;
+    }
+    h2 {
+        font-size: 14px;
+        left: 5% !important;
+        width: 90%;
+        text-align: center;
+        top: 320px !important;
+    }
+    .main {
+        flex-direction: column;
+        align-items: center;
+    }
+    .left, .right {
+        margin-top: 20px;
+        margin-left: 0 !important;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .card1, .card2, .card3, .card4, .card5, .card6 {
+        margin: 15px 0;
+        text-align: center;
+    }
+}
+
+
+@media only screen and (max-width: 1005px) {
+    h1 {
+        font-size: 40px;
+    }
+    h2 {
+        font-size: 16px;
+        text-align: center;
+    }
+    
+}
